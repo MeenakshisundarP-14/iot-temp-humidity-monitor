@@ -4,7 +4,8 @@
 Build a cloud-connected sensor node that reads ambient temperature and humidity and uploads the readings to ThingSpeak every 15 seconds for live cloud graphing.
 
 ## Live Simulation
-- **Wokwi Simulation:** [Open Live Simulation](PASTE_YOUR_PUBLIC_WOKWI_URL_HERE)
+- **Wokwi Simulation:** [Open Live Simulation](https://wokwi.com/projects/483836300301265921)
+-
 
 ## Platform & Components
 > **Simulation Note:** The GlowLogics handbook targets an **ESP8266 NodeMCU + DHT11/DHT22**. For Wokwi browser simulation, this build uses an **ESP32 DevKit C V4** with built-in virtual Wi-Fi (`Wokwi-GUEST`) and a **DHT22** sensor.
